@@ -1,0 +1,8 @@
+{
+  "local_port": ":3105",
+  "local_socks_port": ":3106",
+  "remote_server": "",
+  "tunnel_password": "",
+  "auth_user": "",
+  "auth_pass": ""
+}
